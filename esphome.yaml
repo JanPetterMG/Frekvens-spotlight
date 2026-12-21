@@ -1,4 +1,4 @@
-# Source: https://github.com/VIPnytt/Frekvens/tree/main/extra/IKEA-Frekvens-LED-spotlight
+# Source: https://github.com/JanPetterMG/Frekvens-spotlight
 
 esphome:
   name: frekvens-spotlight
